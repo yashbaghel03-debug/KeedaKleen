@@ -1,0 +1,18 @@
+# KeedaKleen
+
+KeedaKleen is a pest control service for homes, flats and food businesses across all sectors of Chandigarh, India. Its stated standard: kid- and pet-safe treatments, fast same-day service and guaranteed results under clear service rules.
+
+## Pages
+
+- / — Landing page: treatments (cockroach gel treatment, termite barrier seal, commercial kitchen protocol, rodent control), service rules, and an online visit-booking form (name, mobile number, Chandigarh address, treatment type, preferred date and time slot).
+- /owner/login — Private owner sign-in (no public content).
+
+## Notes
+
+- Bookings are enquiries; the business confirms each visit by phone call. Customers can request a date change after booking.
+- Service list and rates shown on the page are sample content until the owner confirms them.
+
+## Contact
+
+- Phone / WhatsApp: +91 70535 31872
+- Email: yashds7053@gmail.com

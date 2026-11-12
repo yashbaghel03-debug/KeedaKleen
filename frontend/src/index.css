@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    margin: 0;
+    font-family:
+        "Avenir Next", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family:
+        source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+@layer base {
+    :root {
+        --background: 40 33% 97%;
+        --foreground: 30 19% 14%;
+        --card: 40 33% 97%;
+        --card-foreground: 30 19% 14%;
+        --popover: 40 33% 97%;
+        --popover-foreground: 30 19% 14%;
+        --primary: 30 19% 14%;
+        --primary-foreground: 40 33% 97%;
+        --secondary: 36 31% 94%;
+        --secondary-foreground: 30 19% 14%;
+        --muted: 36 31% 94%;
+        --muted-foreground: 28 18% 38%;
+        --accent: 32 49% 41%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 36 25% 87%;
+        --input: 34 24% 79%;
+        --ring: 32 49% 41%;
+        --chart-1: 12 76% 61%;
+        --chart-2: 173 58% 39%;
+        --chart-3: 197 37% 24%;
+        --chart-4: 43 74% 66%;
+        --chart-5: 27 87% 67%;
+        --radius: 0.5rem;
+    }
+    .dark {
+        --background: 30 19% 9%;
+        --foreground: 40 33% 97%;
+        --card: 30 19% 9%;
+        --card-foreground: 40 33% 97%;
+        --popover: 30 19% 9%;
+        --popover-foreground: 40 33% 97%;
+        --primary: 40 33% 97%;
+        --primary-foreground: 30 19% 9%;
+        --secondary: 30 15% 15%;
+        --secondary-foreground: 40 33% 97%;
+        --muted: 30 15% 15%;
+        --muted-foreground: 30 12% 60%;
+        --accent: 32 49% 41%;
+        --accent-foreground: 0 0% 100%;
+        --destructive: 0 62.8% 30.6%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 30 15% 15%;
+        --input: 30 15% 15%;
+        --ring: 32 49% 41%;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+/* ---- KeedaKleen "Care & Sanctuary" direction styles (ported from /app/design/direction.html) ---- */
+
+.font-serif-display {
+    font-family: "Bodoni Moda", "Didot", "Bodoni 72", "Bodoni MT", "Big Caslon", serif;
+    letter-spacing: -0.01em;
+}
+
+.kk-ln {
+    display: block;
+    overflow: hidden;
+}
+.kk-ln > span {
+    display: block;
+    animation: kk-up 0.9s cubic-bezier(0.2, 0.7, 0, 1) both;
+}
+.kk-ln:nth-child(2) > span {
+    animation-delay: 0.12s;
+}
+
+.kk-fade {
+    animation: kk-up 0.8s cubic-bezier(0.2, 0.7, 0, 1) both;
+    animation-delay: 0.4s;
+}
+
+.kk-wipe {
+    animation: kk-wipe 1.2s 0.2s cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+
+.kk-draw {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+    animation: kk-line 2s 0.3s ease both;
+}
+
+.kk-mq {
+    display: flex;
+    width: max-content;
+    animation: kk-mq 35s linear infinite;
+}
+
+@keyframes kk-up {
+    from { transform: translateY(110%); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes kk-wipe {
+    from { clip-path: inset(100% 0 0 0); }
+    to { clip-path: inset(0); }
+}
+@keyframes kk-line {
+    from { stroke-dashoffset: 1; }
+    to { stroke-dashoffset: 0; }
+}
+@keyframes kk-mq {
+    to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kk-ln > span,
+    .kk-fade,
+    .kk-wipe,
+    .kk-draw,
+    .kk-mq {
+        animation: none !important;
+    }
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+
+    [data-debug-wrapper="true"] > * {
+        margin-left: inherit;
+        margin-right: inherit;
+        margin-top: inherit;
+        margin-bottom: inherit;
+        padding-left: inherit;
+        padding-right: inherit;
+        padding-top: inherit;
+        padding-bottom: inherit;
+        column-gap: inherit;
+        row-gap: inherit;
+        gap: inherit;
+        border-left-width: inherit;
+        border-right-width: inherit;
+        border-top-width: inherit;
+        border-bottom-width: inherit;
+        border-left-style: inherit;
+        border-right-style: inherit;
+        border-top-style: inherit;
+        border-bottom-style: inherit;
+        border-left-color: inherit;
+        border-right-color: inherit;
+        border-top-color: inherit;
+        border-bottom-color: inherit;
+    }
+}

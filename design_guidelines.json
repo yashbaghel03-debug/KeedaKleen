@@ -1,0 +1,205 @@
+{
+  "typography": {
+    "fonts": {
+      "serif": "\"Didot\", \"Bodoni 72\", \"Bodoni MT\", \"Big Caslon\", serif",
+      "sans": "\"Avenir Next\", \"Helvetica Neue\", \"Segoe UI\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SF Mono\", Menlo, monospace"
+    },
+    "hierarchy": "Fluid scaling up to text-7xl for hero, tight tracking for headings, uppercase overlines"
+  },
+  "colors": {
+    "ground": "#fcfaf6",
+    "ground_alt": "#f6f1e8",
+    "ink": "#2b241d",
+    "ink_muted": "#615243",
+    "accent": "#996d38",
+    "border": "#e9e1d3",
+    "dark": "#241e18"
+  },
+  "visual enhancers": {
+    "animations": "Custom keyframe animations: d2-up, d2-wipe, d2-line, d2-mq for marquee",
+    "borders": "Delicate 1px borders (#e9e1d3) tracing containers",
+    "hover_states": "Color inversion (bg-accent to bg-ink) with scale transitions"
+  },
+  "component name": {
+    "buttons": "Square or rounded-sm, high contrast, uppercase tracked out text",
+    "inputs": "Flat borders, focus rings on accent color"
+  },
+  "grids": {
+    "layout": "Asymmetric split 7-col and 5-col in hero. Bento-style 3-col grids for services"
+  },
+  "layouts": {
+    "spacing": "Generous paddings (py-24, py-32). Optical alignment favored over geometric."
+  },
+  "motion": {
+    "entrance": "Staggered fade-up (d2-fade)",
+    "marquee": "Infinite linear translate",
+    "accessibility": "Respect prefers-reduced-motion"
+  },
+  "accessibility": {
+    "contrast": "High contrast dark brown ink on warm linen backgrounds",
+    "focus": "Visible focus states on forms"
+  },
+  "media": {
+    "treatment": "Images in constrained aspect ratios (4/5 for hero, 16/10 for services) with colored backdrops before load"
+  },
+  "3d libraries": {
+    "usage": "None required based on direction"
+  },
+  "image_urls": {
+    "hero: certified pest technician calmly preparing clean odorless gel in a bright family living room": "https://images.unsplash.com/photo-1581578017093-cd30fce4eeb7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxwZXN0JTIwY29udHJvbCUyMHRlY2huaWNpYW58ZW58MHx8fHwxNzk0MjE2ODYzfDA&ixlib=rb-4.1.0&q=85",
+    "service-1: hygienic kitchen drawer treatment with precision applicator": "https://images.unsplash.com/photo-1757387240036-d7eb9b096c40?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwyfHxwZXN0JTIwY29udHJvbCUyMHRlY2huaWNpYW4lMjBob21lJTIwa2l0Y2hlbnxlbnwwfHx8fDE3OTQyMTY4NDV8MA&ixlib=rb-4.1.0&q=85",
+    "service-2: subtle skirting board treatment protecting wooden door frames": "https://images.unsplash.com/photo-1609561515089-91b7fa540820?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHx0ZXJtaXRlJTIwd29vZCUyMGluc3BlY3Rpb258ZW58MHx8fHwxNzk0MjE2ODQ1fDA&ixlib=rb-4.1.0&q=85",
+    "service-3: restaurant kitchen safety inspection and sanitary reporting": "https://images.unsplash.com/photo-1771360963016-1408c2de12c4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTN8MHwxfHNlYXJjaHwyfHxyZXN0YXVyYW50JTIwY29tbWVyY2lhbCUyMGtpdGNoZW58ZW58MHx8fHwxNzk0MjE2ODUzfDA&ixlib=rb-4.1.0&q=85"
+  },
+  "component_path": {
+    "html": "Custom raw HTML + Tailwind preferred for layout as per Approved Direction."
+  },
+  "instructions_to_main_agent": "/app/design/direction.html is the visual source of truth. These guidelines transcribe it and add real images. On any conflict, the direction file wins.",
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": "All interactive and key informational elements MUST include a data-testid attribute to facilitate robust automated testing. DO NOT use complete transparent background in header. Always use the specified border colors and subtle shadows. Do NOT apply transition: all.",
+  "build_manifest": {
+    "direction": {
+      "path": "/app/design/direction.html",
+      "app_type": "trades-home",
+      "ambition": "A3",
+      "mode": "light",
+      "rail": "booking",
+      "spine": "LOCAL",
+      "name": "Care & Sanctuary",
+      "tone": "Refined Editorial",
+      "axes": {
+        "layout": "asymmetric-split",
+        "hero": "split-copy-media",
+        "tone_register": "elevated-caring",
+        "proof": "honest-empty",
+        "motion": "interactive-reveal",
+        "colour": "warm-linen+forest-gold",
+        "type_pairing": "serif-display+sans-body"
+      }
+    },
+    "tone_tokens": {
+      "fonts": {
+        "serif": "\"Didot\", \"Bodoni 72\", \"Bodoni MT\", \"Big Caslon\", serif",
+        "sans": "\"Avenir Next\", \"Helvetica Neue\", \"Segoe UI\", Arial, sans-serif",
+        "mono": "ui-monospace, \"SF Mono\", Menlo, monospace"
+      },
+      "colors": {
+        "ground": "#fcfaf6",
+        "ground_alt": "#f6f1e8",
+        "ink": "#2b241d",
+        "ink_muted": "#615243",
+        "accent": "#996d38",
+        "border": "#e9e1d3",
+        "dark": "#241e18"
+      },
+      "border_radius": "rounded-lg",
+      "spacing_step": "generous (py-24 to py-32)",
+      "shadow_usage": "subtle ambient shadows on cards and images"
+    },
+    "conversion_wiring": {
+      "primary_action": "booking",
+      "hero_buttons": [
+        {
+          "text": "Schedule An Inspection",
+          "action": "anchor to #booking"
+        },
+        {
+          "text": "Direct WhatsApp",
+          "action": "anchor to #booking"
+        }
+      ],
+      "form_fields": [
+        "Customer Name",
+        "Contact Phone",
+        "Premises Address (Chandigarh)",
+        "Treatment Type (select)",
+        "Requested Time"
+      ]
+    },
+    "content_slots": [
+      {
+        "slot": "business-name",
+        "text": "KeedaKleen",
+        "source": "brief"
+      },
+      {
+        "slot": "tagline",
+        "text": "Safe for family. Sure against pests.",
+        "source": "brief"
+      },
+      {
+        "slot": "service-area",
+        "text": "All Chandigarh Sectors",
+        "source": "brief"
+      },
+      {
+        "slot": "differentiator",
+        "text": "Safe for kids and pets, fast same-day service, and guaranteed results under clear service rules across Chandigarh.",
+        "source": "brief"
+      },
+      {
+        "slot": "service-title-1",
+        "text": "Residential Roach Defense",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-desc-1",
+        "text": "Odorless gel matrices placed directly into nesting crevices without vacating.",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-rule-1",
+        "text": "2-Hour Visit",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-title-2",
+        "text": "Termite Barrier Seal",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-desc-2",
+        "text": "Sub-surface fluid injection forming an impenetrable perimeter under woodwork.",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-rule-2",
+        "text": "3-Year Written Seal",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-title-3",
+        "text": "Commercial Kitchen Protocol",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-desc-3",
+        "text": "Discreet night-time clearance tailored for Chandigarh dining establishments.",
+        "source": "placeholder"
+      },
+      {
+        "slot": "service-rule-3",
+        "text": "Night Operational",
+        "source": "placeholder"
+      },
+      {
+        "slot": "reviews-empty-state",
+        "text": "Reviews from verified Chandigarh families and kitchen managers will be updated here as treatment reports are submitted.",
+        "source": "placeholder"
+      }
+    ],
+    "fabrication_guardrails": [
+      "Do NOT add fake statistics",
+      "Do NOT add fake review counts or star ratings",
+      "Do NOT add awards or certifications",
+      "Do NOT add founding years",
+      "Do NOT add fake press mentions or named clients",
+      "Do NOT add fake testimonials"
+    ],
+    "locale": {
+      "language": "English",
+      "currency": "INR (₹)",
+      "location": "Chandigarh, India"
+    }
+  }
+}
