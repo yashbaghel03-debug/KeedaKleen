@@ -179,7 +179,7 @@ export default function Landing() {
   }
 
   return (
-    <div className="bg-[#fcfaf6] text-[#2b241d] antialiased selection:bg-[#c28e4e] selection:text-white">
+    <div style={{ backgroundColor: "#fcfaf6", color: "#2b241d", minHeight: "100vh" }} className="bg-[#fcfaf6] text-[#2b241d] antialiased selection:bg-[#c28e4e] selection:text-white">
       {/* NAV */}
       <header data-testid="site-header" className="sticky top-0 z-50 bg-[#fcfaf6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
