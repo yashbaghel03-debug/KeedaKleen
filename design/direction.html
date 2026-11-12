@@ -1,0 +1,298 @@
+<div class="dir-2 bg-[#fcfaf6] text-[#2b241d] font-sans antialiased selection:bg-[#c28e4e] selection:text-[#ffffff]">
+  <style>
+    .dir-2 {
+      --font-serif: "Didot", "Bodoni 72", "Bodoni MT", "Big Caslon", serif;
+      --font-sans: "Avenir Next", "Helvetica Neue", "Segoe UI", Arial, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+    }
+    .dir-2 .serif { font-family: var(--font-serif); letter-spacing: -0.01em; }
+    .dir-2 .sans { font-family: var(--font-sans); }
+    .dir-2 .mono { font-family: var(--font-mono); }
+
+    .dir-2 .ln { display: block; overflow: hidden; }
+    .dir-2 .ln > span { display: block; animation: d2-up 0.9s cubic-bezier(0.2, 0.7, 0, 1) both; }
+    .dir-2 .ln:nth-child(2) > span { animation-delay: 0.12s; }
+    
+    .dir-2 .d2-fade { animation: d2-up 0.8s cubic-bezier(0.2, 0.7, 0, 1) both; animation-delay: 0.4s; }
+    .dir-2 .d2-wipe { animation: d2-wipe 1.2s 0.2s cubic-bezier(0.7, 0, 0.2, 1) both; }
+
+    .dir-2 .d2-draw {
+      stroke-dasharray: 1;
+      stroke-dashoffset: 0;
+      animation: d2-line 2s 0.3s ease both;
+    }
+
+    .dir-2 .mq {
+      display: flex;
+      width: max-content;
+      animation: d2-mq 35s linear infinite;
+    }
+
+    @keyframes d2-up { from { transform: translateY(110%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+    @keyframes d2-wipe { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+    @keyframes d2-line { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes d2-mq { to { transform: translateX(-50%); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .dir-2 * { animation: none !important; }
+    }
+  </style>
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-[#fcfaf6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <nav class="flex items-center gap-3">
+        <!-- Didone-era Monogram Shield Mark -->
+        <svg class="w-8 h-8 text-[#996d38]" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="#996d38" stroke-width="1.5"/>
+          <path class="d2-draw" pathLength="1" d="M11 10V22M11 16L15 11M11 16L15 21M17 10V22M17 16L21 11M17 16L21 21" stroke="#2b241d" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="flex flex-col">
+          <span class="serif text-2xl font-bold tracking-tight text-[#2b241d] leading-none" data-content-slot="business-name" data-slot-source="brief">KeedaKleen</span>
+          <span class="text-[10px] tracking-[0.14em] uppercase text-[#996d38] font-semibold" data-content-slot="tagline" data-slot-source="brief">Safe for family. Sure against pests.</span>
+        </div>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="#services" class="hidden md:inline-block text-xs uppercase tracking-[0.14em] text-[#716252] hover:text-[#2b241d]">Treatments</a>
+        <a href="#why-us" class="hidden md:inline-block text-xs uppercase tracking-[0.14em] text-[#716252] hover:text-[#2b241d]">Our Standard</a>
+        <a href="#booking" class="bg-[#2b241d] hover:bg-[#996d38] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors shadow-md">
+          Request Service
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO (Asymmetric Split: Copy + Media) -->
+  <section class="py-20 md:py-28 bg-[#fcfaf6] text-[#2b241d] border-b border-[#e9e1d3]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Copy Column -->
+        <div class="lg:col-span-7">
+          <span class="text-xs uppercase tracking-[0.16em] text-[#996d38] font-bold block mb-4" data-content-slot="service-area" data-slot-source="brief">All Chandigarh Sectors</span>
+          
+          <h1 class="serif text-5xl md:text-6xl lg:text-7xl font-normal leading-[1.0] text-[#2b241d] mb-6">
+            <span class="ln"><span>Pure Living Spaces.</span></span>
+            <span class="ln"><span>Zero Pest Intrusion.</span></span>
+          </h1>
+
+          <p class="d2-fade text-lg text-[#615243] leading-relaxed mb-8 max-w-xl font-normal" data-content-slot="differentiator" data-slot-source="brief">
+            Safe for kids and pets, fast same-day service, and guaranteed results under clear service rules across Chandigarh.
+          </p>
+
+          <div class="d2-fade flex flex-wrap items-center gap-4">
+            <a href="#booking" class="bg-[#996d38] hover:bg-[#2b241d] text-[#ffffff] font-medium text-xs uppercase tracking-[0.14em] px-7 py-4 rounded transition-all shadow-lg shadow-[#996d38]/20">
+              Schedule An Inspection
+            </a>
+            <a href="#booking" class="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-4 rounded transition-colors">
+              Direct WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Media Hero Slot -->
+        <div class="lg:col-span-5">
+          <figure class="d2-wipe relative aspect-[4/5] bg-[#ebdcc8] rounded-lg overflow-hidden flex items-end p-6 border border-[#decfba] shadow-xl" data-image-slot="hero: certified pest technician calmly preparing clean odorless gel in a bright family living room">
+            <div class="relative z-10 bg-[#fcfaf6]/90 backdrop-blur-sm p-4 rounded border border-[#e0d2c0] w-full">
+              <span class="text-[10px] uppercase tracking-[0.14em] text-[#996d38] block font-semibold mb-1">Standard of Care</span>
+              <p class="text-xs text-[#2b241d] font-medium">Bayer-certified eco gel matrices safe for indoor infants & pets.</p>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL MARQUEE -->
+  <section class="bg-[#2b241d] text-[#fcfaf6] py-4 border-b border-[#3d3329] overflow-hidden text-xs uppercase tracking-[0.18em]">
+    <div class="mq">
+      <div class="flex items-center gap-10 pr-10">
+        <span>Family Safe Chemistry</span> <span>/</span>
+        <span>Same Day Chandigarh Dispatch</span> <span>/</span>
+        <span>Guaranteed Eradication</span> <span>/</span>
+        <span>Food-Safety Compliant</span> <span>/</span>
+      </div>
+      <div class="flex items-center gap-10 pr-10">
+        <span>Family Safe Chemistry</span> <span>/</span>
+        <span>Same Day Chandigarh Dispatch</span> <span>/</span>
+        <span>Guaranteed Eradication</span> <span>/</span>
+        <span>Food-Safety Compliant</span> <span>/</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="py-24 md:py-32 bg-[#f6f1e8] text-[#2b241d] border-b border-[#e9e1d3]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-2xl mb-16">
+        <span class="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Refined Protection</span>
+        <h2 class="serif text-3xl md:text-5xl text-[#2b241d]">Signature Treatment Suites</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Suite 1 -->
+        <div class="bg-[#fcfaf6] border border-[#e5dcd0] p-6 rounded-lg flex flex-col justify-between">
+          <div>
+            <figure class="relative aspect-[16/10] bg-[#ebdcc8] mb-5 rounded flex items-end p-4" data-image-slot="service-1: hygienic kitchen drawer treatment with precision applicator">
+              <figcaption class="text-[10px] uppercase tracking-[0.14em] text-[#716252]">Precision Gel Dot Application</figcaption>
+            </figure>
+            <h3 class="serif text-2xl text-[#2b241d] mb-2" data-content-slot="service-title-1" data-slot-source="placeholder">Residential Roach Defense</h3>
+            <p class="text-xs text-[#615243] leading-relaxed mb-4" data-content-slot="service-desc-1" data-slot-source="placeholder">Odorless gel matrices placed directly into nesting crevices without vacating.</p>
+          </div>
+          <div class="pt-4 border-t border-[#ebdcc8] flex justify-between text-xs text-[#996d38]">
+            <span data-content-slot="service-rule-1" data-slot-source="placeholder">2-Hour Visit</span>
+            <span class="font-bold">₹899</span>
+          </div>
+        </div>
+
+        <!-- Suite 2 -->
+        <div class="bg-[#fcfaf6] border border-[#e5dcd0] p-6 rounded-lg flex flex-col justify-between">
+          <div>
+            <figure class="relative aspect-[16/10] bg-[#ebdcc8] mb-5 rounded flex items-end p-4" data-image-slot="service-2: subtle skirting board treatment protecting wooden door frames">
+              <figcaption class="text-[10px] uppercase tracking-[0.14em] text-[#716252]">Wood Preservation Drill</figcaption>
+            </figure>
+            <h3 class="serif text-2xl text-[#2b241d] mb-2" data-content-slot="service-title-2" data-slot-source="placeholder">Termite Barrier Seal</h3>
+            <p class="text-xs text-[#615243] leading-relaxed mb-4" data-content-slot="service-desc-2" data-slot-source="placeholder">Sub-surface fluid injection forming an impenetrable perimeter under woodwork.</p>
+          </div>
+          <div class="pt-4 border-t border-[#ebdcc8] flex justify-between text-xs text-[#996d38]">
+            <span data-content-slot="service-rule-2" data-slot-source="placeholder">3-Year Written Seal</span>
+            <span class="font-bold">₹2,499</span>
+          </div>
+        </div>
+
+        <!-- Suite 3 -->
+        <div class="bg-[#fcfaf6] border border-[#e5dcd0] p-6 rounded-lg flex flex-col justify-between">
+          <div>
+            <figure class="relative aspect-[16/10] bg-[#ebdcc8] mb-5 rounded flex items-end p-4" data-image-slot="service-3: restaurant kitchen safety inspection and sanitary reporting">
+              <figcaption class="text-[10px] uppercase tracking-[0.14em] text-[#716252]">HACCP Dining Hygiene</figcaption>
+            </figure>
+            <h3 class="serif text-2xl text-[#2b241d] mb-2" data-content-slot="service-title-3" data-slot-source="placeholder">Commercial Kitchen Protocol</h3>
+            <p class="text-xs text-[#615243] leading-relaxed mb-4" data-content-slot="service-desc-3" data-slot-source="placeholder">Discreet night-time clearance tailored for Chandigarh dining establishments.</p>
+          </div>
+          <div class="pt-4 border-t border-[#ebdcc8] flex justify-between text-xs text-[#996d38]">
+            <span data-content-slot="service-rule-3" data-slot-source="placeholder">Night Operational</span>
+            <span class="font-bold">Custom Contract</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section id="why-us" class="py-24 md:py-32 bg-[#fcfaf6] text-[#2b241d] border-b border-[#e9e1d3]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <div class="lg:col-span-5">
+          <span class="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Our Service Rules</span>
+          <h2 class="serif text-3xl md:text-5xl text-[#2b241d] mb-6">Built on Honest Execution</h2>
+          <p class="text-sm text-[#615243] leading-relaxed">
+            We operate with strict safety principles to guarantee your peace of mind and pristine premises.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="p-6 bg-[#f6f1e8] rounded-lg border border-[#e5dcd0]">
+            <span class="text-xs text-[#996d38] font-bold uppercase tracking-widest block mb-1">Standard I</span>
+            <h3 class="serif text-xl font-bold mb-2">Kid & Pet Sanctuary</h3>
+            <p class="text-xs text-[#615243] leading-relaxed">Zero harmful airborne sprays. We use targeted baits that remain inert to humans.</p>
+          </div>
+          <div class="p-6 bg-[#f6f1e8] rounded-lg border border-[#e5dcd0]">
+            <span class="text-xs text-[#996d38] font-bold uppercase tracking-widest block mb-1">Standard II</span>
+            <h3 class="serif text-xl font-bold mb-2">Prompt Same-Day Crew</h3>
+            <p class="text-xs text-[#615243] leading-relaxed">Swift response throughout all sectors of Chandigarh without delay.</p>
+          </div>
+          <div class="p-6 bg-[#f6f1e8] rounded-lg border border-[#e5dcd0]">
+            <span class="text-xs text-[#996d38] font-bold uppercase tracking-widest block mb-1">Standard III</span>
+            <h3 class="serif text-xl font-bold mb-2">Assured Re-Visit</h3>
+            <p class="text-xs text-[#615243] leading-relaxed">Complete satisfaction backing every single residential or commercial contract.</p>
+          </div>
+          <div class="p-6 bg-[#f6f1e8] rounded-lg border border-[#e5dcd0]">
+            <span class="text-xs text-[#996d38] font-bold uppercase tracking-widest block mb-1">Standard IV</span>
+            <h3 class="serif text-xl font-bold mb-2">Transparent Invoicing</h3>
+            <p class="text-xs text-[#615243] leading-relaxed">Fixed rates and clear scope before our technician begins the work.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEEDBACK (Honest Empty State) -->
+  <section id="feedback" class="py-24 md:py-32 bg-[#f6f1e8] text-[#2b241d] border-b border-[#e9e1d3]">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-xl mx-auto text-center">
+        <span class="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Client Testimonials</span>
+        <h2 class="serif text-3xl md:text-4xl text-[#2b241d] mb-6">Homeowner & Restaurant Reviews</h2>
+        <div class="p-8 bg-[#fcfaf6] border border-[#e2d6c5] rounded-lg shadow-sm" data-content-slot="reviews-empty-state" data-slot-source="placeholder">
+          <p class="text-xs text-[#716252] leading-relaxed">
+            Reviews from verified Chandigarh families and kitchen managers will be updated here as treatment reports are submitted.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING & CONTACT RAIL -->
+  <section id="booking" class="py-24 md:py-32 bg-[#fcfaf6] text-[#2b241d]">
+    <div class="max-w-4xl mx-auto px-6">
+      <div class="text-center mb-12">
+        <span class="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Reserve An Appointment</span>
+        <h2 class="serif text-4xl md:text-5xl text-[#2b241d]">Book Your Visit</h2>
+        <p class="text-xs text-[#716252] mt-3">Receive immediate confirmation from our Chandigarh dispatch desk.</p>
+      </div>
+
+      <div class="bg-[#f6f1e8] border border-[#e5dcd0] p-8 md:p-12 rounded-xl shadow-md">
+        <form class="space-y-6" onsubmit="return false;">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Customer Name</label>
+              <input type="text" placeholder="e.g. Ananya Sharma" class="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Contact Phone</label>
+              <input type="tel" placeholder="e.g. 98140 12345" class="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Premises Address (Chandigarh)</label>
+            <input type="text" placeholder="SCO or House No., Sector, Chandigarh" class="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label class="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Treatment Type</label>
+              <select class="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors">
+                <option>Cockroach Gel Treatment</option>
+                <option>Sub-Terranean Termite Defense</option>
+                <option>Commercial Kitchen Protocol</option>
+                <option>Rodent Barrier Extermination</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Requested Time</label>
+              <input type="text" placeholder="Morning / Afternoon slot" class="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-[#2b241d] hover:bg-[#996d38] text-[#fcfaf6] font-medium text-xs uppercase tracking-[0.16em] py-4 rounded transition-colors shadow">
+            Submit Booking Details
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#241e18] text-[#a89988] py-12 border-t border-[#3a3127]">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-3">
+        <span class="serif text-lg text-[#fcfaf6]">KeedaKleen</span>
+        <span>•</span>
+        <span>Chandigarh Pest Control</span>
+      </div>
+      <div>
+        <span>Dedicated to children, pets, and food hygiene safety.</span>
+      </div>
+    </div>
+  </footer>
+</div>
