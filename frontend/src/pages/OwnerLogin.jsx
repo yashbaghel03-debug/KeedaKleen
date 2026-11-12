@@ -28,7 +28,7 @@ export default function OwnerLogin() {
   }
 
   return (
-    <div className="min-h-screen bg-[#fcfaf6] text-[#2b241d] antialiased flex items-center justify-center px-6">
+    <div className="min-h-screen bg-[#F5F1E6] text-[#2b241d] antialiased flex items-center justify-center px-6">
       <div className="w-full max-w-md">
         <a href="/" data-testid="login-brand-link" className="flex items-center gap-3 justify-center mb-10">
           <svg className="w-8 h-8 text-[#996d38]" viewBox="0 0 32 32" fill="none" aria-hidden="true">

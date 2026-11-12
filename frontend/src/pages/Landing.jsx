@@ -179,9 +179,9 @@ export default function Landing() {
   }
 
   return (
-    <div className="bg-[#fcfaf6] text-[#2b241d] antialiased selection:bg-[#c28e4e] selection:text-white">
+    <div className="bg-[#F5F1E6] text-[#2b241d] antialiased selection:bg-[#c28e4e] selection:text-white">
       {/* NAV */}
-      <header data-testid="site-header" className="sticky top-0 z-50 bg-[#fcfaf6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
+      <header data-testid="site-header" className="sticky top-0 z-50 bg-[#F5F1E6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <a href="#top" data-testid="brand-logo-link" className="flex items-center gap-3">
             <svg className="w-8 h-8 text-[#996d38]" viewBox="0 0 32 32" fill="none" aria-hidden="true">
@@ -332,7 +332,7 @@ export default function Landing() {
       </section>
 
       {/* FEEDBACK */}
-      <section id="feedback" className="py-24 md:py-32 bg-[#fcfaf6] border-b border-[#e9e1d3]">
+      <section id="feedback" className="py-24 md:py-32 bg-[#F5F1E6] border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-xl mx-auto text-center mb-12">
             <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Client Testimonials</span>

@@ -79,7 +79,7 @@ export default function OwnerDashboard() {
 
   if (user === null || user === false) {
     return (
-      <div className="min-h-screen bg-[#fcfaf6] flex items-center justify-center">
+      <div className="min-h-screen bg-[#F5F1E6] flex items-center justify-center">
         <span data-testid="dashboard-loading" className="text-xs uppercase tracking-[0.16em] text-[#996d38]">Loading…</span>
       </div>
     );
@@ -92,8 +92,8 @@ export default function OwnerDashboard() {
   const monthLabel = monthCursor.toLocaleString("en-IN", { month: "long", year: "numeric" });
 
   return (
-    <div data-testid="owner-dashboard" className="min-h-screen bg-[#fcfaf6] text-[#2b241d] antialiased">
-      <header className="sticky top-0 z-50 bg-[#fcfaf6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
+    <div data-testid="owner-dashboard" className="min-h-screen bg-[#F5F1E6] text-[#2b241d] antialiased">
+      <header className="sticky top-0 z-50 bg-[#F5F1E6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <svg className="w-8 h-8 text-[#996d38]" viewBox="0 0 32 32" fill="none" aria-hidden="true">
