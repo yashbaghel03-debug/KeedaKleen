@@ -172,3 +172,15 @@ code {
         border-bottom-color: inherit;
     }
 }
+
+
+/* Keep the public site in its light ivory brand theme, regardless of OS/browser dark mode. */
+html,
+body,
+#root,
+.App {
+    min-height: 100%;
+    background-color: #fcfaf6 !important;
+    color: #2b241d;
+    color-scheme: light;
+}
