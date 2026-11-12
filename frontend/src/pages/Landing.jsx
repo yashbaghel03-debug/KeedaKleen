@@ -74,6 +74,21 @@ const STANDARDS = [
   { n: "IV", title: "Transparent Invoicing", desc: "Fixed rates and clear scope before our technician begins the work." },
 ];
 
+const SUPPLIED_FEEDBACK = [
+  {
+    id: "supplied-1",
+    text: "The person did a good job. He was very nice & courteous and went about his job well. Overall, good work.",
+  },
+  {
+    id: "supplied-2",
+    text: "Thank you for the excellent pest control service. You were punctual, knowledgeable, and very thorough in your work. I appreciate how clearly you explained the process and made sure every area was treated properly. Your professionalism and attention to detail made a big difference, and the results speak for themselves. Great job!",
+  },
+  {
+    id: "supplied-3",
+    text: "Very polite and nice Mr Arjun Singh. Completely focused on the job in hand and did extra check to ensure no point is left.",
+  },
+];
+
 const TREATMENTS = [
   "Cockroach Gel Treatment",
   "Sub-Terranean Termite Defense",
@@ -146,6 +161,7 @@ export default function Landing() {
   }
 
   const set = (k) => (e) => setForm((f) => ({ ...f, [k]: e.target.value }));
+  const displayedReviews = reviews?.length ? reviews : SUPPLIED_FEEDBACK;
 
   async function handleSubmit(e) {
     e.preventDefault();
@@ -316,7 +332,7 @@ export default function Landing() {
       </section>
 
       {/* FEEDBACK */}
-      <section id="feedback" className="py-24 md:py-32 bg-[#f6f1e8] border-b border-[#e9e1d3]">
+      <section id="feedback" className="py-24 md:py-32 bg-[#fcfaf6] border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-xl mx-auto text-center mb-12">
             <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Client Testimonials</span>
@@ -324,27 +340,25 @@ export default function Landing() {
           </div>
           {reviews === null ? (
             <p data-testid="reviews-loading" className="text-center text-xs text-[#716252]">Loading reviews…</p>
-          ) : reviews.length === 0 ? (
-            <div data-testid="reviews-empty-state" className="max-w-xl mx-auto p-8 bg-[#fcfaf6] border border-[#e2d6c5] rounded-lg shadow-sm text-center">
-              <p className="text-xs text-[#716252] leading-relaxed">
-                Reviews from verified Chandigarh families and kitchen managers will be updated here as treatment reports are submitted.
-              </p>
-            </div>
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              {reviews.map((r) => (
-                <figure key={r.id} data-testid={`review-card-${r.id}`} className="bg-[#fcfaf6] border border-[#e2d6c5] rounded-lg p-6 shadow-sm flex flex-col justify-between">
+              {displayedReviews.map((r) => (
+                <figure key={r.id} data-testid={`review-card-${r.id}`} className="bg-[#f6f1e8] border border-[#e2d6c5] rounded-lg p-6 shadow-sm flex flex-col justify-between">
                   <div>
-                    <div className="flex items-center gap-1 mb-4" aria-label={`${r.rating} out of 5 stars`}>
-                      {[1, 2, 3, 4, 5].map((n) => (
-                        <Star key={n} data-testid={`review-star-${r.id}-${n}`} className={`w-4 h-4 ${n <= r.rating ? "fill-[#996d38] text-[#996d38]" : "fill-[#e2d6c5] text-[#e2d6c5]"}`} />
-                      ))}
-                    </div>
+                    {r.rating ? (
+                      <div className="flex items-center gap-1 mb-4" aria-label={`${r.rating} out of 5 stars`}>
+                        {[1, 2, 3, 4, 5].map((n) => (
+                          <Star key={n} data-testid={`review-star-${r.id}-${n}`} className={`w-4 h-4 ${n <= r.rating ? "fill-[#996d38] text-[#996d38]" : "fill-[#e2d6c5] text-[#e2d6c5]"}`} />
+                        ))}
+                      </div>
+                    ) : null}
                     <blockquote className="text-sm text-[#2b241d] leading-relaxed mb-4">“{r.text}”</blockquote>
                   </div>
                   <figcaption>
-                    <p className="text-xs font-bold text-[#2b241d] uppercase tracking-[0.12em]">{r.name}</p>
-                    <p className="text-[11px] text-[#996d38] mt-0.5">{r.location} · {r.service}</p>
+                    <p className="text-xs font-bold text-[#2b241d] uppercase tracking-[0.12em]">{r.name || "Customer feedback"}</p>
+                    {r.location && r.service ? (
+                      <p className="text-[11px] text-[#996d38] mt-0.5">{r.location} · {r.service}</p>
+                    ) : null}
                   </figcaption>
                 </figure>
               ))}
