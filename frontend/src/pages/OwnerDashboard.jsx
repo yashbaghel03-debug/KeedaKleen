@@ -105,7 +105,7 @@ export default function OwnerDashboard() {
               <span className="text-[10px] tracking-[0.14em] uppercase text-[#996d38] font-semibold">Dispatch Desk</span>
             </div>
           </div>
-          <button type="button" data-testid="logout-btn" onClick={handleLogout} className="inline-flex items-center gap-2 border border-[#d1c2ad] hover:border-[#2b241d] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors">
+          <button type="button" data-testid="logout-btn" onClick={handleLogout} className="inline-flex items-center gap-2 border border-[#d1c2ad] hover:border-[#a87942] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors">
             <LogOut className="w-4 h-4" /> Sign Out
           </button>
         </div>
@@ -117,11 +117,11 @@ export default function OwnerDashboard() {
           <div className="flex items-center justify-between mb-6">
             <h2 className="font-serif-display text-3xl" data-testid="calendar-heading">Appointment Calendar</h2>
             <div className="flex items-center gap-2">
-              <button type="button" data-testid="cal-prev-btn" onClick={() => setMonthCursor((d) => new Date(d.getFullYear(), d.getMonth() - 1, 1))} className="p-2 border border-[#d1c2ad] rounded hover:border-[#2b241d] transition-colors" aria-label="Previous month">
+              <button type="button" data-testid="cal-prev-btn" onClick={() => setMonthCursor((d) => new Date(d.getFullYear(), d.getMonth() - 1, 1))} className="p-2 border border-[#d1c2ad] rounded hover:border-[#a87942] transition-colors" aria-label="Previous month">
                 <ChevronLeft className="w-4 h-4" />
               </button>
               <span data-testid="cal-month-label" className="text-xs uppercase tracking-[0.14em] text-[#615243] w-36 text-center">{monthLabel}</span>
-              <button type="button" data-testid="cal-next-btn" onClick={() => setMonthCursor((d) => new Date(d.getFullYear(), d.getMonth() + 1, 1))} className="p-2 border border-[#d1c2ad] rounded hover:border-[#2b241d] transition-colors" aria-label="Next month">
+              <button type="button" data-testid="cal-next-btn" onClick={() => setMonthCursor((d) => new Date(d.getFullYear(), d.getMonth() + 1, 1))} className="p-2 border border-[#d1c2ad] rounded hover:border-[#a87942] transition-colors" aria-label="Next month">
                 <ChevronRight className="w-4 h-4" />
               </button>
             </div>

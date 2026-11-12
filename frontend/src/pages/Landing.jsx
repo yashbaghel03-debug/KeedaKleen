@@ -196,7 +196,7 @@ export default function Landing() {
           <div className="flex items-center gap-4">
             <a href="#services" data-testid="nav-treatments-link" className="hidden md:inline-block text-xs uppercase tracking-[0.14em] text-[#716252] hover:text-[#2b241d] transition-colors">Treatments</a>
             <a href="#why-us" data-testid="nav-why-us-link" className="hidden md:inline-block text-xs uppercase tracking-[0.14em] text-[#716252] hover:text-[#2b241d] transition-colors">Our Standard</a>
-            <a href="#booking" data-testid="nav-request-service-btn" className="bg-[#2b241d] hover:bg-[#a87942] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors shadow-md">
+            <a href="#booking" data-testid="nav-request-service-btn" className="bg-[#a87942] hover:bg-[#996d38] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors shadow-md">
               Request Service
             </a>
           </div>
@@ -217,10 +217,10 @@ export default function Landing() {
                 Safe for kids and pets, fast same-day service, and guaranteed results under clear service rules across Chandigarh.
               </p>
               <div className="kk-fade flex flex-wrap items-center gap-4">
-                <a href="#booking" data-testid="hero-book-btn" className="bg-[#a87942] hover:bg-[#2b241d] text-white font-medium text-xs uppercase tracking-[0.14em] px-7 py-4 rounded transition-colors shadow-lg shadow-[#a87942]/20">
+                <a href="#booking" data-testid="hero-book-btn" className="bg-[#a87942] hover:bg-[#996d38] text-white font-medium text-xs uppercase tracking-[0.14em] px-7 py-4 rounded transition-colors shadow-lg shadow-[#a87942]/20">
                   Schedule An Inspection
                 </a>
-                <a href={waLink} target="_blank" rel="noopener noreferrer" data-testid="hero-whatsapp-btn" className="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-4 rounded transition-colors inline-flex items-center gap-2">
+                <a href={waLink} target="_blank" rel="noopener noreferrer" data-testid="hero-whatsapp-btn" className="border border-[#d1c2ad] hover:border-[#a87942] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-4 rounded transition-colors inline-flex items-center gap-2">
                   <MessageCircle className="w-4 h-4" /> Direct WhatsApp
                 </a>
               </div>
@@ -241,7 +241,7 @@ export default function Landing() {
       </section>
 
       {/* MARQUEE */}
-      <section className="bg-[#2b241d] text-[#fcfaf6] py-4 border-b border-[#3d3329] overflow-hidden text-xs uppercase tracking-[0.18em]" aria-hidden="true">
+      <section className="bg-[#a87942] text-[#fcfaf6] py-4 border-b border-[#996d38] overflow-hidden text-xs uppercase tracking-[0.18em]" aria-hidden="true">
         <div className="kk-mq">
           {[0, 1].map((i) => (
             <div key={i} className="flex items-center gap-10 pr-10">
@@ -267,7 +267,7 @@ export default function Landing() {
                 <div>
                   <figure className="relative aspect-[16/10] bg-[#ebdcc8] mb-5 rounded overflow-hidden">
                     <img src={s.img} alt={s.alt} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-                    <figcaption className="absolute bottom-0 left-0 right-0 p-4 text-[10px] uppercase tracking-[0.14em] text-[#fcfaf6] bg-[#2b241d]/60 backdrop-blur-sm">{s.caption}</figcaption>
+                    <figcaption className="absolute bottom-0 left-0 right-0 p-4 text-[10px] uppercase tracking-[0.14em] text-[#fcfaf6] bg-[#a87942]/80 backdrop-blur-sm">{s.caption}</figcaption>
                   </figure>
                   <h3 data-testid={`service-title-${i + 1}`} className="font-serif-display text-2xl text-[#2b241d] mb-2">{s.title}</h3>
                   <p className="text-xs text-[#615243] leading-relaxed mb-4">{s.desc}</p>
@@ -386,7 +386,7 @@ export default function Landing() {
                     <p className="text-sm text-[#615243] leading-relaxed max-w-md mx-auto">
                       Your visit request for {booked.treatment_type} on {booked.preferred_date} has been cancelled. No technician will visit.
                     </p>
-                    <button type="button" data-testid="book-again-after-cancel-btn" onClick={() => { setBooked(null); setCancelled(false); setRescheduled(false); setForm({ name: "", phone: "", address: "", treatment_type: TREATMENTS[0], preferred_date: "", preferred_slot: SLOTS[0] }); }} className="mt-8 border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
+                    <button type="button" data-testid="book-again-after-cancel-btn" onClick={() => { setBooked(null); setCancelled(false); setRescheduled(false); setForm({ name: "", phone: "", address: "", treatment_type: TREATMENTS[0], preferred_date: "", preferred_slot: SLOTS[0] }); }} className="mt-8 border border-[#d1c2ad] hover:border-[#a87942] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
                       Book A New Visit
                     </button>
                   </div>
@@ -398,7 +398,7 @@ export default function Landing() {
                       <button type="button" data-testid="cancel-confirm-btn" onClick={handleCancel} disabled={cancelSubmitting} className="bg-[#7c2d2d] hover:bg-[#5b1f1f] disabled:opacity-60 text-white text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
                         {cancelSubmitting ? "Cancelling…" : "Yes, Cancel Visit"}
                       </button>
-                      <button type="button" data-testid="cancel-back-btn" onClick={() => setShowCancel(false)} className="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
+                      <button type="button" data-testid="cancel-back-btn" onClick={() => setShowCancel(false)} className="border border-[#d1c2ad] hover:border-[#a87942] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
                         Keep My Visit
                       </button>
                     </div>
@@ -425,28 +425,28 @@ export default function Landing() {
                       </div>
                     </div>
                     <div className="flex gap-3">
-                      <button type="submit" data-testid="reschedule-submit-btn" disabled={rsSubmitting} className="flex-1 bg-[#a87942] hover:bg-[#2b241d] disabled:opacity-60 text-white text-xs uppercase tracking-[0.14em] py-3 rounded transition-colors">
+                      <button type="submit" data-testid="reschedule-submit-btn" disabled={rsSubmitting} className="flex-1 bg-[#a87942] hover:bg-[#996d38] disabled:opacity-60 text-white text-xs uppercase tracking-[0.14em] py-3 rounded transition-colors">
                         {rsSubmitting ? "Sending…" : "Send Request"}
                       </button>
-                      <button type="button" data-testid="reschedule-cancel-btn" onClick={() => setShowReschedule(false)} className="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors">
+                      <button type="button" data-testid="reschedule-cancel-btn" onClick={() => setShowReschedule(false)} className="border border-[#d1c2ad] hover:border-[#a87942] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors">
                         Keep Current
                       </button>
                     </div>
                   </form>
                 ) : (
                   <div className="mt-8 flex flex-wrap justify-center gap-4">
-                    <a href={`tel:${PHONE}`} data-testid="confirmation-call-btn" className="bg-[#2b241d] hover:bg-[#a87942] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors inline-flex items-center gap-2">
+                    <a href={`tel:${PHONE}`} data-testid="confirmation-call-btn" className="bg-[#a87942] hover:bg-[#996d38] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors inline-flex items-center gap-2">
                       <Phone className="w-4 h-4" /> Call Us Now
                     </a>
                     {!rescheduled && (
-                      <button type="button" data-testid="reschedule-open-btn" onClick={() => setShowReschedule(true)} className="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors inline-flex items-center gap-2">
+                      <button type="button" data-testid="reschedule-open-btn" onClick={() => setShowReschedule(true)} className="border border-[#d1c2ad] hover:border-[#a87942] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors inline-flex items-center gap-2">
                         <CalendarClock className="w-4 h-4" /> Request Date Change
                       </button>
                     )}
                     <button type="button" data-testid="cancel-open-btn" onClick={() => setShowCancel(true)} className="border border-[#d1c2ad] hover:border-[#7c2d2d] hover:text-[#7c2d2d] text-[#615243] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
                       Cancel Visit
                     </button>
-                    <button type="button" data-testid="book-another-btn" onClick={() => { setBooked(null); setRescheduled(false); setForm({ name: "", phone: "", address: "", treatment_type: TREATMENTS[0], preferred_date: "", preferred_slot: SLOTS[0] }); }} className="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
+                    <button type="button" data-testid="book-another-btn" onClick={() => { setBooked(null); setRescheduled(false); setForm({ name: "", phone: "", address: "", treatment_type: TREATMENTS[0], preferred_date: "", preferred_slot: SLOTS[0] }); }} className="border border-[#d1c2ad] hover:border-[#a87942] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
                       Book Another Visit
                     </button>
                   </div>
@@ -490,7 +490,7 @@ export default function Landing() {
                     </div>
                   </div>
                 </div>
-                <button type="submit" data-testid="booking-submit-btn" disabled={submitting} className="w-full bg-[#2b241d] hover:bg-[#a87942] disabled:opacity-60 text-[#fcfaf6] font-medium text-xs uppercase tracking-[0.16em] py-4 rounded transition-colors shadow">
+                <button type="submit" data-testid="booking-submit-btn" disabled={submitting} className="w-full bg-[#a87942] hover:bg-[#996d38] disabled:opacity-60 text-[#fcfaf6] font-medium text-xs uppercase tracking-[0.16em] py-4 rounded transition-colors shadow">
                   {submitting ? "Submitting…" : "Submit Booking Details"}
                 </button>
               </form>
@@ -508,13 +508,13 @@ export default function Landing() {
           </div>
           <div className="text-center">
             <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">Call The Dispatch Desk</span>
-            <a href={`tel:${PHONE}`} data-testid="footer-call-btn" className="inline-flex items-center gap-2 bg-[#2b241d] hover:bg-[#a87942] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
+            <a href={`tel:${PHONE}`} data-testid="footer-call-btn" className="inline-flex items-center gap-2 bg-[#a87942] hover:bg-[#996d38] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
               <Phone className="w-4 h-4" /> Tap To Call
             </a>
           </div>
           <div className="md:text-right">
             <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">WhatsApp</span>
-            <a href={waLink} target="_blank" rel="noopener noreferrer" data-testid="footer-whatsapp-btn" className="inline-flex items-center gap-2 border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
+            <a href={waLink} target="_blank" rel="noopener noreferrer" data-testid="footer-whatsapp-btn" className="inline-flex items-center gap-2 border border-[#d1c2ad] hover:border-[#a87942] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
               <MessageCircle className="w-4 h-4" /> Chat With Us
             </a>
           </div>

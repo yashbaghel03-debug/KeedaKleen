@@ -52,7 +52,7 @@ export default function OwnerLogin() {
               <label htmlFor="login-password" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Password</label>
               <input id="login-password" data-testid="login-password-input" type="password" required value={password} onChange={(e) => setPassword(e.target.value)} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-sm px-4 py-3 rounded outline-none transition-colors" />
             </div>
-            <button type="submit" data-testid="login-submit-btn" disabled={submitting} className="w-full bg-[#2b241d] hover:bg-[#996d38] disabled:opacity-60 text-[#fcfaf6] text-xs uppercase tracking-[0.16em] py-4 rounded transition-colors shadow">
+            <button type="submit" data-testid="login-submit-btn" disabled={submitting} className="w-full bg-[#a87942] hover:bg-[#996d38] disabled:opacity-60 text-[#fcfaf6] text-xs uppercase tracking-[0.16em] py-4 rounded transition-colors shadow">
               {submitting ? "Signing in…" : "Sign In"}
             </button>
           </form>
