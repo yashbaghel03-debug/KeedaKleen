@@ -17,11 +17,11 @@ code {
 
 @layer base {
     :root {
-        --background: 44 42.857% 93.137%;
+        --background: 40 43% 98%;
         --foreground: 30 19% 14%;
-        --card: 40 33% 97%;
+        --card: 40 43% 98%;
         --card-foreground: 30 19% 14%;
-        --popover: 40 33% 97%;
+        --popover: 40 43% 98%;
         --popover-foreground: 30 19% 14%;
         --primary: 30 19% 14%;
         --primary-foreground: 40 33% 97%;
@@ -29,13 +29,13 @@ code {
         --secondary-foreground: 30 19% 14%;
         --muted: 36 31% 94%;
         --muted-foreground: 28 18% 38%;
-        --accent: 32 49% 41%;
+        --accent: 34 43% 46%;
         --accent-foreground: 0 0% 100%;
         --destructive: 0 84.2% 60.2%;
         --destructive-foreground: 0 0% 98%;
         --border: 36 25% 87%;
         --input: 34 24% 79%;
-        --ring: 32 49% 41%;
+        --ring: 34 43% 46%;
         --chart-1: 12 76% 61%;
         --chart-2: 173 58% 39%;
         --chart-3: 197 37% 24%;
