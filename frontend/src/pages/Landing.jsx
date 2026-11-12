@@ -179,24 +179,24 @@ export default function Landing() {
   }
 
   return (
-    <div className="bg-[#F5F1E6] text-[#2b241d] antialiased selection:bg-[#c28e4e] selection:text-white">
+    <div className="bg-[#fcfaf6] text-[#2b241d] antialiased selection:bg-[#c28e4e] selection:text-white">
       {/* NAV */}
-      <header data-testid="site-header" className="sticky top-0 z-50 bg-[#F5F1E6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
+      <header data-testid="site-header" className="sticky top-0 z-50 bg-[#fcfaf6]/95 backdrop-blur-md border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <a href="#top" data-testid="brand-logo-link" className="flex items-center gap-3">
-            <svg className="w-8 h-8 text-[#996d38]" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-              <circle cx="16" cy="16" r="14" stroke="#996d38" strokeWidth="1.5" />
+            <svg className="w-8 h-8 text-[#a87942]" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="14" stroke="#a87942" strokeWidth="1.5" />
               <path className="kk-draw" pathLength="1" d="M11 10V22M11 16L15 11M11 16L15 21M17 10V22M17 16L21 11M17 16L21 21" stroke="#2b241d" strokeWidth="1.5" strokeLinecap="round" />
             </svg>
             <div className="flex flex-col">
               <span data-testid="brand-name" className="font-serif-display text-2xl font-bold tracking-tight text-[#2b241d] leading-none">KeedaKleen</span>
-              <span data-testid="brand-tagline" className="text-[10px] tracking-[0.14em] uppercase text-[#996d38] font-semibold">Safe for family. Sure against pests.</span>
+              <span data-testid="brand-tagline" className="text-[10px] tracking-[0.14em] uppercase text-[#a87942] font-semibold">Safe for family. Sure against pests.</span>
             </div>
           </a>
           <div className="flex items-center gap-4">
             <a href="#services" data-testid="nav-treatments-link" className="hidden md:inline-block text-xs uppercase tracking-[0.14em] text-[#716252] hover:text-[#2b241d] transition-colors">Treatments</a>
             <a href="#why-us" data-testid="nav-why-us-link" className="hidden md:inline-block text-xs uppercase tracking-[0.14em] text-[#716252] hover:text-[#2b241d] transition-colors">Our Standard</a>
-            <a href="#booking" data-testid="nav-request-service-btn" className="bg-[#2b241d] hover:bg-[#996d38] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors shadow-md">
+            <a href="#booking" data-testid="nav-request-service-btn" className="bg-[#2b241d] hover:bg-[#a87942] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors shadow-md">
               Request Service
             </a>
           </div>
@@ -208,7 +208,7 @@ export default function Landing() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
-              <span data-testid="hero-service-area" className="text-xs uppercase tracking-[0.16em] text-[#996d38] font-bold block mb-4">All Chandigarh Sectors</span>
+              <span data-testid="hero-service-area" className="text-xs uppercase tracking-[0.16em] text-[#a87942] font-bold block mb-4">All Chandigarh Sectors</span>
               <h1 className="font-serif-display text-5xl md:text-6xl lg:text-7xl font-normal leading-[1.0] text-[#2b241d] mb-6">
                 <span className="kk-ln"><span>Pure Living Spaces.</span></span>
                 <span className="kk-ln"><span>Zero Pest Intrusion.</span></span>
@@ -217,7 +217,7 @@ export default function Landing() {
                 Safe for kids and pets, fast same-day service, and guaranteed results under clear service rules across Chandigarh.
               </p>
               <div className="kk-fade flex flex-wrap items-center gap-4">
-                <a href="#booking" data-testid="hero-book-btn" className="bg-[#996d38] hover:bg-[#2b241d] text-white font-medium text-xs uppercase tracking-[0.14em] px-7 py-4 rounded transition-colors shadow-lg shadow-[#996d38]/20">
+                <a href="#booking" data-testid="hero-book-btn" className="bg-[#a87942] hover:bg-[#2b241d] text-white font-medium text-xs uppercase tracking-[0.14em] px-7 py-4 rounded transition-colors shadow-lg shadow-[#a87942]/20">
                   Schedule An Inspection
                 </a>
                 <a href={waLink} target="_blank" rel="noopener noreferrer" data-testid="hero-whatsapp-btn" className="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-4 rounded transition-colors inline-flex items-center gap-2">
@@ -230,7 +230,7 @@ export default function Landing() {
                 <img src={IMAGES.hero} alt="Certified pest technician calmly preparing clean odorless gel in a bright family living room" className="absolute inset-0 w-full h-full object-cover" loading="eager" />
                 <div className="absolute inset-x-0 bottom-0 p-6">
                   <div data-testid="hero-media-caption" className="relative z-10 bg-[#fcfaf6]/90 backdrop-blur-sm p-4 rounded border border-[#e0d2c0] w-full">
-                    <span className="text-[10px] uppercase tracking-[0.14em] text-[#996d38] block font-semibold mb-1">Standard of Care</span>
+                    <span className="text-[10px] uppercase tracking-[0.14em] text-[#a87942] block font-semibold mb-1">Standard of Care</span>
                     <p className="text-xs text-[#2b241d] font-medium">Bayer-certified eco gel matrices safe for indoor infants &amp; pets.</p>
                   </div>
                 </div>
@@ -255,10 +255,10 @@ export default function Landing() {
       </section>
 
       {/* SERVICES */}
-      <section id="services" className="py-24 md:py-32 bg-[#f6f1e8] border-b border-[#e9e1d3]">
+      <section id="services" className="py-24 md:py-32 bg-[#f8f4ed] border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-2xl mb-16">
-            <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Refined Protection</span>
+            <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">Refined Protection</span>
             <h2 className="font-serif-display text-3xl md:text-5xl text-[#2b241d]">Signature Treatment Suites</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -272,7 +272,7 @@ export default function Landing() {
                   <h3 data-testid={`service-title-${i + 1}`} className="font-serif-display text-2xl text-[#2b241d] mb-2">{s.title}</h3>
                   <p className="text-xs text-[#615243] leading-relaxed mb-4">{s.desc}</p>
                 </div>
-                <div className="pt-4 border-t border-[#ebdcc8] flex justify-between text-xs text-[#996d38]">
+                <div className="pt-4 border-t border-[#ebdcc8] flex justify-between text-xs text-[#a87942]">
                   <span>{s.rule}</span>
                   <span className="font-bold">{s.price}</span>
                 </div>
@@ -287,7 +287,7 @@ export default function Landing() {
       <section id="gallery" className="py-24 md:py-32 border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-2xl mb-16">
-            <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">On The Ground</span>
+            <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">On The Ground</span>
             <h2 className="font-serif-display text-3xl md:text-5xl text-[#2b241d]">Pest Control for Hotels &amp; Restaurants</h2>
             <p className="text-sm text-[#615243] leading-relaxed mt-4">
               Discreet, after-hours treatment around live kitchens — safe for food-preparation zones and compliant with dining-hygiene standards.
@@ -312,7 +312,7 @@ export default function Landing() {
         <div className="max-w-6xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
             <div className="lg:col-span-5">
-              <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Our Service Rules</span>
+              <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">Our Service Rules</span>
               <h2 className="font-serif-display text-3xl md:text-5xl text-[#2b241d] mb-6">Built on Honest Execution</h2>
               <p className="text-sm text-[#615243] leading-relaxed">
                 We operate with strict safety principles to guarantee your peace of mind and pristine premises.
@@ -320,8 +320,8 @@ export default function Landing() {
             </div>
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
               {STANDARDS.map((s) => (
-                <div key={s.n} data-testid={`standard-${s.n}`} className="p-6 bg-[#f6f1e8] rounded-lg border border-[#e5dcd0]">
-                  <span className="text-xs text-[#996d38] font-bold uppercase tracking-widest block mb-1">Standard {s.n}</span>
+                <div key={s.n} data-testid={`standard-${s.n}`} className="p-6 bg-[#f8f4ed] rounded-lg border border-[#e5dcd0]">
+                  <span className="text-xs text-[#a87942] font-bold uppercase tracking-widest block mb-1">Standard {s.n}</span>
                   <h3 className="font-serif-display text-xl font-bold mb-2">{s.title}</h3>
                   <p className="text-xs text-[#615243] leading-relaxed">{s.desc}</p>
                 </div>
@@ -332,10 +332,10 @@ export default function Landing() {
       </section>
 
       {/* FEEDBACK */}
-      <section id="feedback" className="py-24 md:py-32 bg-[#F5F1E6] border-b border-[#e9e1d3]">
+      <section id="feedback" className="py-24 md:py-32 bg-[#fcfaf6] border-b border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6">
           <div className="max-w-xl mx-auto text-center mb-12">
-            <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Client Testimonials</span>
+            <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">Client Testimonials</span>
             <h2 className="font-serif-display text-3xl md:text-4xl text-[#2b241d]">Homeowner &amp; Restaurant Reviews</h2>
           </div>
           {reviews === null ? (
@@ -343,12 +343,12 @@ export default function Landing() {
           ) : (
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {displayedReviews.map((r) => (
-                <figure key={r.id} data-testid={`review-card-${r.id}`} className="bg-[#f6f1e8] border border-[#e2d6c5] rounded-lg p-6 shadow-sm flex flex-col justify-between">
+                <figure key={r.id} data-testid={`review-card-${r.id}`} className="bg-[#f8f4ed] border border-[#e2d6c5] rounded-lg p-6 shadow-sm flex flex-col justify-between">
                   <div>
                     {r.rating ? (
                       <div className="flex items-center gap-1 mb-4" aria-label={`${r.rating} out of 5 stars`}>
                         {[1, 2, 3, 4, 5].map((n) => (
-                          <Star key={n} data-testid={`review-star-${r.id}-${n}`} className={`w-4 h-4 ${n <= r.rating ? "fill-[#996d38] text-[#996d38]" : "fill-[#e2d6c5] text-[#e2d6c5]"}`} />
+                          <Star key={n} data-testid={`review-star-${r.id}-${n}`} className={`w-4 h-4 ${n <= r.rating ? "fill-[#a87942] text-[#a87942]" : "fill-[#e2d6c5] text-[#e2d6c5]"}`} />
                         ))}
                       </div>
                     ) : null}
@@ -357,7 +357,7 @@ export default function Landing() {
                   <figcaption>
                     <p className="text-xs font-bold text-[#2b241d] uppercase tracking-[0.12em]">{r.name || "Customer feedback"}</p>
                     {r.location && r.service ? (
-                      <p className="text-[11px] text-[#996d38] mt-0.5">{r.location} · {r.service}</p>
+                      <p className="text-[11px] text-[#a87942] mt-0.5">{r.location} · {r.service}</p>
                     ) : null}
                   </figcaption>
                 </figure>
@@ -371,15 +371,15 @@ export default function Landing() {
       <section id="booking" className="py-24 md:py-32">
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
-            <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Reserve An Appointment</span>
+            <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">Reserve An Appointment</span>
             <h2 className="font-serif-display text-4xl md:text-5xl text-[#2b241d]">Book Your Visit</h2>
             <p className="text-xs text-[#716252] mt-3">Receive immediate confirmation from our Chandigarh dispatch desk.</p>
           </div>
 
-          <div className="bg-[#f6f1e8] border border-[#e5dcd0] p-8 md:p-12 rounded-xl shadow-md">
+          <div className="bg-[#f8f4ed] border border-[#e5dcd0] p-8 md:p-12 rounded-xl shadow-md">
             {booked ? (
               <div data-testid="booking-confirmation" className="text-center py-8">
-                <CheckCircle2 className={`w-12 h-12 mx-auto mb-4 ${cancelled ? "text-[#a89988]" : "text-[#996d38]"}`} />
+                <CheckCircle2 className={`w-12 h-12 mx-auto mb-4 ${cancelled ? "text-[#a89988]" : "text-[#a87942]"}`} />
                 <h3 className="font-serif-display text-2xl text-[#2b241d] mb-2">{cancelled ? "Visit Cancelled" : rescheduled ? "Reschedule Request Sent" : "Visit Request Received"}</h3>
                 {cancelled ? (
                   <div>
@@ -411,21 +411,21 @@ export default function Landing() {
 
                 {showReschedule ? (
                   <form data-testid="reschedule-form" onSubmit={handleReschedule} className="mt-8 max-w-md mx-auto bg-[#fcfaf6] border border-[#e2d6c5] rounded-lg p-6 text-left space-y-4">
-                    <p className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold">Request A Date Change</p>
+                    <p className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold">Request A Date Change</p>
                     <div className="grid grid-cols-2 gap-3">
                       <div>
                         <label htmlFor="rs-date" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">New Date</label>
-                        <input id="rs-date" data-testid="reschedule-date-input" type="date" required min={today()} value={rsDate} onChange={(e) => setRsDate(e.target.value)} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+                        <input id="rs-date" data-testid="reschedule-date-input" type="date" required min={today()} value={rsDate} onChange={(e) => setRsDate(e.target.value)} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
                       </div>
                       <div>
                         <label htmlFor="rs-slot" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">New Slot</label>
-                        <select id="rs-slot" data-testid="reschedule-slot-select" value={rsSlot} onChange={(e) => setRsSlot(e.target.value)} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors">
+                        <select id="rs-slot" data-testid="reschedule-slot-select" value={rsSlot} onChange={(e) => setRsSlot(e.target.value)} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors">
                           {SLOTS.map((s) => <option key={s}>{s}</option>)}
                         </select>
                       </div>
                     </div>
                     <div className="flex gap-3">
-                      <button type="submit" data-testid="reschedule-submit-btn" disabled={rsSubmitting} className="flex-1 bg-[#996d38] hover:bg-[#2b241d] disabled:opacity-60 text-white text-xs uppercase tracking-[0.14em] py-3 rounded transition-colors">
+                      <button type="submit" data-testid="reschedule-submit-btn" disabled={rsSubmitting} className="flex-1 bg-[#a87942] hover:bg-[#2b241d] disabled:opacity-60 text-white text-xs uppercase tracking-[0.14em] py-3 rounded transition-colors">
                         {rsSubmitting ? "Sending…" : "Send Request"}
                       </button>
                       <button type="button" data-testid="reschedule-cancel-btn" onClick={() => setShowReschedule(false)} className="border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-5 py-3 rounded transition-colors">
@@ -435,7 +435,7 @@ export default function Landing() {
                   </form>
                 ) : (
                   <div className="mt-8 flex flex-wrap justify-center gap-4">
-                    <a href={`tel:${PHONE}`} data-testid="confirmation-call-btn" className="bg-[#2b241d] hover:bg-[#996d38] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors inline-flex items-center gap-2">
+                    <a href={`tel:${PHONE}`} data-testid="confirmation-call-btn" className="bg-[#2b241d] hover:bg-[#a87942] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors inline-flex items-center gap-2">
                       <Phone className="w-4 h-4" /> Call Us Now
                     </a>
                     {!rescheduled && (
@@ -459,38 +459,38 @@ export default function Landing() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <label htmlFor="bk-name" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Customer Name</label>
-                    <input id="bk-name" data-testid="booking-name-input" type="text" required minLength={2} value={form.name} onChange={set("name")} placeholder="e.g. Ananya Sharma" className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+                    <input id="bk-name" data-testid="booking-name-input" type="text" required minLength={2} value={form.name} onChange={set("name")} placeholder="e.g. Ananya Sharma" className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
                   </div>
                   <div>
                     <label htmlFor="bk-phone" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Contact Phone</label>
-                    <input id="bk-phone" data-testid="booking-phone-input" type="tel" required minLength={8} value={form.phone} onChange={set("phone")} placeholder="e.g. 98140 12345" className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+                    <input id="bk-phone" data-testid="booking-phone-input" type="tel" required minLength={8} value={form.phone} onChange={set("phone")} placeholder="e.g. 98140 12345" className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
                   </div>
                 </div>
                 <div>
                   <label htmlFor="bk-address" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Premises Address (Chandigarh)</label>
-                  <input id="bk-address" data-testid="booking-address-input" type="text" required minLength={5} value={form.address} onChange={set("address")} placeholder="SCO or House No., Sector, Chandigarh" className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+                  <input id="bk-address" data-testid="booking-address-input" type="text" required minLength={5} value={form.address} onChange={set("address")} placeholder="SCO or House No., Sector, Chandigarh" className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
                     <label htmlFor="bk-treatment" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Treatment Type</label>
-                    <select id="bk-treatment" data-testid="booking-treatment-select" value={form.treatment_type} onChange={set("treatment_type")} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors">
+                    <select id="bk-treatment" data-testid="booking-treatment-select" value={form.treatment_type} onChange={set("treatment_type")} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors">
                       {TREATMENTS.map((t) => <option key={t}>{t}</option>)}
                     </select>
                   </div>
                   <div className="grid grid-cols-2 gap-3">
                     <div>
                       <label htmlFor="bk-date" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Date</label>
-                      <input id="bk-date" data-testid="booking-date-input" type="date" required min={today()} value={form.preferred_date} onChange={set("preferred_date")} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
+                      <input id="bk-date" data-testid="booking-date-input" type="date" required min={today()} value={form.preferred_date} onChange={set("preferred_date")} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors" />
                     </div>
                     <div>
                       <label htmlFor="bk-slot" className="block text-xs uppercase tracking-[0.14em] text-[#615243] mb-2 font-medium">Slot</label>
-                      <select id="bk-slot" data-testid="booking-slot-select" value={form.preferred_slot} onChange={set("preferred_slot")} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#996d38] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors">
+                      <select id="bk-slot" data-testid="booking-slot-select" value={form.preferred_slot} onChange={set("preferred_slot")} className="w-full bg-[#fcfaf6] border border-[#d8ccbc] focus:border-[#a87942] text-[#2b241d] text-sm px-4 py-3 rounded outline-none transition-colors">
                         {SLOTS.map((s) => <option key={s}>{s}</option>)}
                       </select>
                     </div>
                   </div>
                 </div>
-                <button type="submit" data-testid="booking-submit-btn" disabled={submitting} className="w-full bg-[#2b241d] hover:bg-[#996d38] disabled:opacity-60 text-[#fcfaf6] font-medium text-xs uppercase tracking-[0.16em] py-4 rounded transition-colors shadow">
+                <button type="submit" data-testid="booking-submit-btn" disabled={submitting} className="w-full bg-[#2b241d] hover:bg-[#a87942] disabled:opacity-60 text-[#fcfaf6] font-medium text-xs uppercase tracking-[0.16em] py-4 rounded transition-colors shadow">
                   {submitting ? "Submitting…" : "Submit Booking Details"}
                 </button>
               </form>
@@ -500,20 +500,20 @@ export default function Landing() {
       </section>
 
       {/* CONTACT / SERVICE AREA */}
-      <section id="contact" className="py-16 bg-[#f6f1e8] border-t border-[#e9e1d3]">
+      <section id="contact" className="py-16 bg-[#f8f4ed] border-t border-[#e9e1d3]">
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
           <div>
-            <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Service Area</span>
+            <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">Service Area</span>
             <p data-testid="contact-area" className="text-sm text-[#2b241d] font-medium">Every sector of Chandigarh — homes, flats, cafes, restaurants &amp; commercial kitchens.</p>
           </div>
           <div className="text-center">
-            <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">Call The Dispatch Desk</span>
-            <a href={`tel:${PHONE}`} data-testid="footer-call-btn" className="inline-flex items-center gap-2 bg-[#2b241d] hover:bg-[#996d38] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
+            <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">Call The Dispatch Desk</span>
+            <a href={`tel:${PHONE}`} data-testid="footer-call-btn" className="inline-flex items-center gap-2 bg-[#2b241d] hover:bg-[#a87942] text-[#fcfaf6] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
               <Phone className="w-4 h-4" /> Tap To Call
             </a>
           </div>
           <div className="md:text-right">
-            <span className="text-xs uppercase tracking-[0.14em] text-[#996d38] font-semibold block mb-2">WhatsApp</span>
+            <span className="text-xs uppercase tracking-[0.14em] text-[#a87942] font-semibold block mb-2">WhatsApp</span>
             <a href={waLink} target="_blank" rel="noopener noreferrer" data-testid="footer-whatsapp-btn" className="inline-flex items-center gap-2 border border-[#d1c2ad] hover:border-[#2b241d] text-[#2b241d] text-xs uppercase tracking-[0.14em] px-6 py-3 rounded transition-colors">
               <MessageCircle className="w-4 h-4" /> Chat With Us
             </a>
